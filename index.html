@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Papan Skor Sepak Bola</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="scoreboard">
+        <div class="timer-container">
+            <span id="timer">00:00</span>
+        </div>
+        <div class="teams">
+            <div class="team team-a">
+                <input type="text" id="team-a-name" value="Tim A" class="team-name">
+                <div id="score-a" class="score">0</div>
+                <button id="add-goal-a" class="btn">Tambah Gol</button>
+            </div>
+            <div class="team team-b">
+                <input type="text" id="team-b-name" value="Tim B" class="team-name">
+                <div id="score-b" class="score">0</div>
+                <button id="add-goal-b" class="btn">Tambah Gol</button>
+            </div>
+        </div>
+        <div class="controls">
+            <button id="reset-score" class="btn reset-btn">Reset Skor</button>
+            <button id="start-timer" class="btn start-btn">Mulai Timer</button>
+            <button id="pause-timer" class="btn pause-btn">Jeda Timer</button>
+            <button id="reset-timer" class="btn reset-btn">Reset Timer</button>
+        </div>
+        <div id="notification" class="notification"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
